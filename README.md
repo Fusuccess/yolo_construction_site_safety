@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-This YOLO11n model detects **safety cones, safety vests, and machinery** in construction-site images. The best checkpoint achieved **0.893 mAP50** and **0.543 mAP50–95** on 114 validation images. The machinery label covers a general category. This run does not distinguish equipment types or detect missing safety gear.
+This YOLO11n model was trained on only three classes from the original dataset: **safety cones, safety vests, and construction machinery**. All other label categories were removed before training. The best checkpoint achieved **0.893 mAP50** and **0.543 mAP50–95** on 114 validation images. The machinery label covers a general category. This run does not distinguish equipment types or detect missing safety gear.
 
 ## Quick start
 
